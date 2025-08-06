@@ -1,0 +1,77 @@
+body {
+    background: linear-gradient(to bottom right, #ffeef2, #fce7f3);
+    font-family: 'Quicksand', sans-serif;
+    color: #333;
+    padding: 40px;
+    line-height: 1.8;
+}
+
+h1, h2, h3 {
+    font-family: 'Pacifico', cursive;
+    color: #d63384;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 2.5em;
+    text-shadow: 1px 1px 3px #ffb3c6;
+}
+
+p {
+    font-size: 1.1em;
+    background-color: #ffffffa8;
+    padding: 15px 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px #ffccd5;
+    margin: 20px auto;
+    max-width: 700px;
+}
+
+audio {
+    display: block;
+    margin: 20px auto;
+    border-radius: 20px;
+    background-color: #ffe0ec;
+    box-shadow: 0 2px 8px #e89fbc;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px #ffd6e0;
+    margin-bottom: 30px;
+}
+
+/* BOTÓN PERSONALIZADO (si agregas uno) */
+button {
+    background-color: #ff69b4;
+    color: white;
+    font-weight: bold;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(255, 105, 180, 0.5);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: #ff85c1;
+}
+
+/* SEPARADOR */
+hr {
+    border: none;
+    height: 2px;
+    background: #f9b6d3;
+    width: 70%;
+    margin: 40px auto;
+    border-radius: 2px;
+}
+
+/* TEXTO DESTACADO */
+strong, b {
+    color: #d63384;
+}
